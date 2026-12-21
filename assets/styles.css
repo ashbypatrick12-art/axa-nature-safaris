@@ -170,9 +170,9 @@ h4 { font-size: 1.15rem; }
 /* Hero slider */
 .hero-slider {
   position: relative;
-  height: 92vh;
-  min-height: 600px;
-  max-height: 900px;
+  height: 78vh;
+  min-height: 540px;
+  max-height: 760px;
   overflow: hidden;
   background: #0d1a14;
   color: #fff;
@@ -211,7 +211,7 @@ h4 { font-size: 1.15rem; }
   z-index: 2;
   width: min(var(--max), calc(100% - 44px));
   margin: 0 auto;
-  padding: 0 0 80px;
+  padding: 0 0 68px;
   max-width: 780px;
 }
 .slide .kick {
@@ -849,8 +849,10 @@ input::placeholder, textarea::placeholder { color: #a8a294; }
   .nav-links.open { display: flex; }
   .nav-cta { margin: 8px 0 0; width: 100%; }
   .nav-cta .btn { width: 100%; }
-  .hero-slider { height: 78vh; min-height: 520px; }
-  .slide-content { padding-bottom: 76px; }
+  .hero-slider { height: 68vh; min-height: 480px; max-height: 620px; }
+  .slide-content { padding-bottom: 58px; }
+  .slide h1 { font-size: clamp(2rem, 8vw, 3.2rem); line-height: 1.05; }
+  .slide p { font-size: 1rem; line-height: 1.55; margin-bottom: 20px; }
   .hero-arrow { display: none; }
   .grid-2, .grid-3, .grid-4, .blog-grid, .reviews, .steps, .split, .incl-grid, .form-grid, .team-banner, .team-grid, .mini-stats, .detail-layout { grid-template-columns: 1fr; }
   .detail-aside { position: static; top: auto; }
