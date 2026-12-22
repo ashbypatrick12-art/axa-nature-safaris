@@ -1006,3 +1006,11 @@ input::placeholder, textarea::placeholder { color: #a8a294; }
 .utb-trust-strip .container div span { color: var(--muted, #687267); font-size: .82rem; margin-top: 2px; }
 .footer-license { margin-top: 8px; color: rgba(255,255,255,.76); font-size: .78rem; line-height: 1.5; }
 @media (max-width: 520px) { .utb-trust-strip .container { justify-content: flex-start; } }
+
+/* Match all site headings to the clean, regular body typeface. */
+h1, h2, h3, h4,
+.dest-tile span {
+  font-family: "Source Sans 3", "Segoe UI", Arial, sans-serif !important;
+  font-weight: 400 !important;
+  letter-spacing: normal;
+}
