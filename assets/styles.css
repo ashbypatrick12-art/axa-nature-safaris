@@ -920,3 +920,78 @@ input::placeholder, textarea::placeholder { color: #a8a294; }
   .steps-grid { grid-template-columns: 1fr; gap: 14px; }
   .step-card { padding: 24px 20px; }
 }
+
+
+/* About navigation dropdown */
+.nav-dropdown { position: relative; }
+.nav-links .nav-dropdown-toggle {
+  appearance: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: #334033;
+  padding: 8px 0;
+  font: inherit;
+  font-size: .92rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  transition: color .25s ease, border-color .25s ease;
+}
+.nav-links .nav-dropdown-toggle:hover,
+.nav-links .nav-dropdown-toggle[aria-expanded="true"],
+.nav-links .nav-dropdown-toggle.active {
+  color: var(--green);
+  border-bottom-color: var(--gold);
+}
+.nav-chevron { font-size: 1rem; line-height: 1; transition: transform .2s ease; }
+.nav-dropdown-toggle[aria-expanded="true"] .nav-chevron { transform: rotate(180deg); }
+.nav-dropdown-menu {
+  display: none;
+  position: absolute;
+  top: calc(100% + 10px);
+  left: -18px;
+  min-width: 205px;
+  margin: 0;
+  padding: 9px;
+  list-style: none;
+  background: rgba(255,255,255,.98);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: 0 14px 34px rgba(21,33,26,.13);
+  z-index: 400;
+}
+.nav-dropdown.open .nav-dropdown-menu { display: block; animation: fadeIn .16s ease; }
+.nav-links .nav-dropdown-menu a {
+  display: block;
+  padding: 11px 12px;
+  border: 0;
+  border-radius: 8px;
+  color: #334033;
+  font-size: .9rem;
+  white-space: nowrap;
+}
+.nav-links .nav-dropdown-menu a:hover,
+.nav-links .nav-dropdown-menu a:focus-visible {
+  background: var(--green-soft);
+  color: var(--green);
+  border: 0;
+}
+@media (max-width: 820px) {
+  .nav-dropdown { width: 100%; }
+  .nav-links .nav-dropdown-toggle { padding: 8px 0; }
+  .nav-dropdown-menu {
+    position: static;
+    min-width: 0;
+    margin: 5px 0 2px 8px;
+    padding: 5px;
+    border: 0;
+    border-left: 2px solid var(--gold);
+    border-radius: 0;
+    box-shadow: none;
+    background: transparent;
+  }
+  .nav-links .nav-dropdown-menu a { padding: 10px 14px; }
+}
