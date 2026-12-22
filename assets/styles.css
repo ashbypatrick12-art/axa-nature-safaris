@@ -1022,3 +1022,36 @@ h1, h2, h3, h4,
   font-weight: 400 !important;
   letter-spacing: normal !important;
 }
+
+
+/* Keep mobile layouts flush with the device viewport. */
+@media (max-width: 820px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: clip;
+  }
+  .header,
+  .hero-slider,
+  .utb-trust-strip,
+  .section,
+  .cta-band,
+  .footer {
+    width: 100%;
+    max-width: 100%;
+  }
+  .nav {
+    width: calc(100% - 32px);
+    min-width: 0;
+    gap: 12px;
+  }
+  .brand {
+    min-width: 0;
+  }
+  .mobile-cta {
+    left: 0;
+    right: 0;
+    width: 100%;
+  }
+}
