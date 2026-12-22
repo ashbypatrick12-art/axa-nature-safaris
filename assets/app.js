@@ -22,6 +22,36 @@
     });
   }
 
+  // About navigation dropdown
+  var aboutDropdown = document.querySelector('.nav-dropdown');
+  var aboutDropdownToggle = document.querySelector('.nav-dropdown-toggle');
+  if(aboutDropdown && aboutDropdownToggle){
+    aboutDropdownToggle.addEventListener('click', function(event){
+      event.stopPropagation();
+      var open = aboutDropdown.classList.toggle('open');
+      aboutDropdownToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    document.addEventListener('click', function(event){
+      if(!aboutDropdown.contains(event.target)){
+        aboutDropdown.classList.remove('open');
+        aboutDropdownToggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+    document.addEventListener('keydown', function(event){
+      if(event.key === 'Escape'){
+        aboutDropdown.classList.remove('open');
+        aboutDropdownToggle.setAttribute('aria-expanded', 'false');
+        aboutDropdownToggle.focus();
+      }
+    });
+    aboutDropdown.querySelectorAll('.nav-dropdown-menu a').forEach(function(link){
+      link.addEventListener('click', function(){
+        aboutDropdown.classList.remove('open');
+        aboutDropdownToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+
   // Package filter
   var filterWrap = document.querySelector('[data-filters]');
   if(filterWrap){
