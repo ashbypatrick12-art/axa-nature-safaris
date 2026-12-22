@@ -995,3 +995,14 @@ input::placeholder, textarea::placeholder { color: #a8a294; }
   }
   .nav-links .nav-dropdown-menu a { padding: 10px 14px; }
 }
+
+
+/* UTB licence trust markers */
+.utb-trust-strip { background: var(--cream, #f5f2e9); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 17px 0; }
+.utb-trust-strip .container { display: flex; align-items: center; justify-content: center; gap: 14px; text-align: left; }
+.utb-trust-mark { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; flex: 0 0 48px; border: 1px solid var(--gold, #b89a58); border-radius: 50%; color: var(--green, #284332); font-weight: 800; font-size: .82rem; letter-spacing: .04em; }
+.utb-trust-strip strong, .utb-trust-strip span:not(.utb-trust-mark) { display: block; }
+.utb-trust-strip strong { color: var(--green, #284332); font-size: .98rem; }
+.utb-trust-strip .container div span { color: var(--muted, #687267); font-size: .82rem; margin-top: 2px; }
+.footer-license { margin-top: 8px; color: rgba(255,255,255,.76); font-size: .78rem; line-height: 1.5; }
+@media (max-width: 520px) { .utb-trust-strip .container { justify-content: flex-start; } }
